@@ -1,0 +1,7 @@
+$ llama-bench -m models/Qwen3-1.7B-Q4_K_M.gguf -p 512,3072 -n 0 -r 3
+| model                          |       size |     params | backend    | ngl |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --------------: | -------------------: |
+| qwen3 1.7B Q4_K - Medium       |   1.03 GiB |     1.72 B | Vulkan     |  -1 |           pp512 |      2793.00 ± 10.80 |
+| qwen3 1.7B Q4_K - Medium       |   1.03 GiB |     1.72 B | Vulkan     |  -1 |          pp3072 |        644.44 ± 0.98 |
+
+build: 1579b0254 (12977)
